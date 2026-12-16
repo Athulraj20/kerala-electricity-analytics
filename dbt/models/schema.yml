@@ -1,0 +1,11 @@
+version: 2
+models:
+  - name: monthly_peak_demand
+    description: Monthly peak demand met in Kerala. Month is stored as its first day.
+    columns:
+      - name: month
+        data_tests: [not_null, unique]
+      - name: peak_demand_met_mw
+        data_tests: [not_null]
+      - name: partial_month
+        data_tests: [not_null]

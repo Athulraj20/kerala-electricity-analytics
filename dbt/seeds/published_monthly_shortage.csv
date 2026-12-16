@@ -1,0 +1,14 @@
+month,average_day_gwh,peak_mw,own_supply_percent,load_factor_percent,shortage_mu,source
+2026-11,91.0,5198.0,12.3,73.1,0.0,https://www.energyproject.in/grid/state/kerala
+2026-10,92.0,5356.0,15.8,71.7,0.93,https://www.energyproject.in/grid/state/kerala
+2026-09,93.0,5459.0,24.2,71.1,48.14,https://www.energyproject.in/grid/state/kerala
+2026-08,84.0,4878.0,31.9,71.6,0.33,https://www.energyproject.in/grid/state/kerala
+2026-07,86.0,4837.0,20.9,74.1,10.79,https://www.energyproject.in/grid/state/kerala
+2026-06,87.0,5477.0,16.3,66.3,7.29,https://www.energyproject.in/grid/state/kerala
+2026-05,97.0,5767.0,22.6,69.8,2.02,https://www.energyproject.in/grid/state/kerala
+2026-04,107.0,6195.0,21.9,72.2,6.23,https://www.energyproject.in/grid/state/kerala
+2026-03,99.0,5861.0,24.4,70.1,0.0,https://www.energyproject.in/grid/state/kerala
+2026-02,91.0,5109.0,20.9,74.2,0.0,https://www.energyproject.in/grid/state/kerala
+2026-01,84.0,4797.0,21.2,73.3,0.0,https://www.energyproject.in/grid/state/kerala
+2025-12,81.0,4582.0,26.7,73.5,0.75,https://www.energyproject.in/grid/state/kerala
+2025-11,84.0,4585.0,27.4,76.1,0.08,https://www.energyproject.in/grid/state/kerala

@@ -1,0 +1,346 @@
+{
+  "units": "MU = million kWh; crore = 10 million rupees; MW = capacity",
+  "annual_accounts": [
+    {
+      "fy": "2024-25",
+      "power_purchase_expense_crore": 12749.65,
+      "source": "https://finance.kerala.gov.in/includeWeb/fileViewer.jsp?dId=d6we5vb8ya9zc7x#page=115"
+    },
+    {
+      "fy": "2025-26",
+      "power_purchase_expense_crore": 11399.3,
+      "operating_revenue_all_markets_crore": 22067.87,
+      "kerala_only_collections_crore": null,
+      "status": "Secondary report of financial results; Kerala-only collections unverified",
+      "source": "https://businessbenchmark.news/article/kseb-slips-into-fy26-loss-as-employee-benefit-costs-surge"
+    }
+  ],
+  "purchase_true_up_2024_25": {
+    "source": "https://www.keraladspc.org/legal/KSERC_Truing_Up_Order_Pages_74_128.pdf#page=2",
+    "rows": [
+      {
+        "line": 1,
+        "description": "Central Generating Stations (CGS)",
+        "row_type": "component",
+        "approved_kerala_periphery_mu": 11565.8,
+        "claimed_cost_crore": 5312.55,
+        "approved_cost_crore": 5312.55
+      },
+      {
+        "line": 2,
+        "description": "Small IPPs within the State",
+        "row_type": "component",
+        "approved_kerala_periphery_mu": 641.78,
+        "claimed_cost_crore": 220.46,
+        "approved_cost_crore": 220.46
+      },
+      {
+        "line": 3,
+        "description": "200MW Wind power from SECI",
+        "row_type": "component",
+        "approved_kerala_periphery_mu": 189.89,
+        "claimed_cost_crore": 54.88,
+        "approved_cost_crore": 54.88
+      },
+      {
+        "line": 4,
+        "description": "Solar Power purchase from sources outside the State",
+        "row_type": "component",
+        "approved_kerala_periphery_mu": 1105.03,
+        "claimed_cost_crore": 267.11,
+        "approved_cost_crore": 267.11
+      },
+      {
+        "line": 5,
+        "description": "Energy purchase from prosumers and captive consumers @APPC",
+        "row_type": "component",
+        "approved_kerala_periphery_mu": 217.3,
+        "claimed_cost_crore": 38.21,
+        "approved_cost_crore": 38.21
+      },
+      {
+        "line": 6,
+        "description": "Fixed cost of RGCCPP- KYLM",
+        "row_type": "component",
+        "approved_kerala_periphery_mu": null,
+        "claimed_cost_crore": 94.42,
+        "approved_cost_crore": 86.1
+      },
+      {
+        "line": 7,
+        "description": "LTA- Maithon & DVC stations",
+        "row_type": "component",
+        "approved_kerala_periphery_mu": 3033.93,
+        "claimed_cost_crore": 1401.26,
+        "approved_cost_crore": 1401.26
+      },
+      {
+        "line": 8,
+        "description": "LTA - Approved DBFOO contracts",
+        "row_type": "component",
+        "approved_kerala_periphery_mu": 2323.25,
+        "claimed_cost_crore": 835.38,
+        "approved_cost_crore": 835.38
+      },
+      {
+        "line": 9,
+        "description": "Power purchase through Medium Term contracts",
+        "row_type": "component",
+        "approved_kerala_periphery_mu": 450.16,
+        "claimed_cost_crore": 181.71,
+        "approved_cost_crore": 181.71
+      },
+      {
+        "line": 10,
+        "description": "Power purchase through short term contracts",
+        "row_type": "component",
+        "approved_kerala_periphery_mu": 1893.35,
+        "claimed_cost_crore": 1235.9,
+        "approved_cost_crore": 1231.52
+      },
+      {
+        "line": 11,
+        "description": "Power purchase through Exchanges",
+        "row_type": "component",
+        "approved_kerala_periphery_mu": 2918.34,
+        "claimed_cost_crore": 1880.17,
+        "approved_cost_crore": 1880.17
+      },
+      {
+        "line": 12,
+        "description": "Deviation settlement",
+        "row_type": "component",
+        "approved_kerala_periphery_mu": 435.6,
+        "claimed_cost_crore": 139.74,
+        "approved_cost_crore": 139.74
+      },
+      {
+        "line": 13,
+        "description": "Power purchase through banking/swap during the year",
+        "row_type": "component",
+        "approved_kerala_periphery_mu": 780.31,
+        "claimed_cost_crore": 8.37,
+        "approved_cost_crore": 8.37
+      },
+      {
+        "line": 14,
+        "description": "Interstate Transmission charges",
+        "row_type": "component",
+        "approved_kerala_periphery_mu": null,
+        "claimed_cost_crore": 1259.48,
+        "approved_cost_crore": 1259.48
+      },
+      {
+        "line": 15,
+        "description": "Cost associated with sale of surplus power",
+        "row_type": "component",
+        "approved_kerala_periphery_mu": null,
+        "claimed_cost_crore": 1,
+        "approved_cost_crore": 1
+      },
+      {
+        "line": 16,
+        "description": "Total Power purchase and cost",
+        "row_type": "total",
+        "approved_kerala_periphery_mu": 25554.74,
+        "claimed_cost_crore": 12930.63,
+        "approved_cost_crore": 12917.93
+      },
+      {
+        "line": 17,
+        "description": "SWAP return during the Year 2024-25",
+        "row_type": "deduction",
+        "approved_kerala_periphery_mu": 1216.5,
+        "claimed_cost_crore": null,
+        "approved_cost_crore": null
+      },
+      {
+        "line": 18,
+        "description": "Less Sale outside the State",
+        "row_type": "deduction",
+        "approved_kerala_periphery_mu": 395.7,
+        "claimed_cost_crore": null,
+        "approved_cost_crore": null
+      },
+      {
+        "line": 19,
+        "description": "UI Export",
+        "row_type": "deduction",
+        "approved_kerala_periphery_mu": 104.7,
+        "claimed_cost_crore": null,
+        "approved_cost_crore": null
+      },
+      {
+        "line": 20,
+        "description": "Net Power Purchase for the year 2024-25",
+        "row_type": "net_total",
+        "approved_kerala_periphery_mu": 23837.84,
+        "claimed_cost_crore": 12930.63,
+        "approved_cost_crore": 12917.93
+      }
+    ]
+  },
+  "tender_offers_2025_26": {
+    "source": "https://dev.erckerala.org/api/storage/orders/GtLct3XERsdDhtZYy31WlrpuqmmHX6KzhgHmnCnC.pdf#page=6",
+    "scope": "Table 5 proposed short-term offers in FY2025-26 only. Capacity and bid prices; actual deliveries and payments unverified.",
+    "rows": [
+      {
+        "month": "Sep-25",
+        "hours": "18.30 to 24.00 Hrs",
+        "bidder": "Greenko Energies Pvt Ltd",
+        "mw": 400,
+        "rupees_per_kwh": 9.2,
+        "source_plant": "Greenko AP01 IREP Pvt Ltd, AP"
+      },
+      {
+        "month": "Oct-25",
+        "hours": "18.30 to 24.00Hrs",
+        "bidder": "Greenko Energies Pvt Ltd",
+        "mw": 200,
+        "rupees_per_kwh": 7.97,
+        "source_plant": "Greenko AP01 IREP Pvt Ltd, AP"
+      },
+      {
+        "month": "Oct-25",
+        "hours": "18.30 to 24.00Hrs",
+        "bidder": "Jindal Power Ltd",
+        "mw": 50,
+        "rupees_per_kwh": 7.97,
+        "source_plant": "JPL , Chattisgarh"
+      },
+      {
+        "month": "Oct-25",
+        "hours": "18.30 to 24.00Hrs",
+        "bidder": "Jindal Power Ltd",
+        "mw": 50,
+        "rupees_per_kwh": 7.97,
+        "source_plant": "JPL,Simhapuri"
+      },
+      {
+        "month": "Nov-25",
+        "hours": "RTC",
+        "bidder": "Powerpulse Trading Solutions Ltd",
+        "mw": 200,
+        "rupees_per_kwh": 4.39,
+        "source_plant": "APL, Raipur TPP"
+      },
+      {
+        "month": "Nov-25",
+        "hours": "18.30 to 24.00Hrs",
+        "bidder": "Greenko Energies Pvt Ltd",
+        "mw": 200,
+        "rupees_per_kwh": 7.47,
+        "source_plant": "Greenko AP01 IREP Pvt Ltd, AP"
+      },
+      {
+        "month": "Nov-25",
+        "hours": "18.30 to 24.00Hrs",
+        "bidder": "Jindal Power Ltd",
+        "mw": 50,
+        "rupees_per_kwh": 7.47,
+        "source_plant": "JPL , Chattisgarh"
+      },
+      {
+        "month": "Nov-25",
+        "hours": "18.30 to 24.00Hrs",
+        "bidder": "Jindal Power Ltd",
+        "mw": 50,
+        "rupees_per_kwh": 7.47,
+        "source_plant": "JPL,Simhapuri"
+      },
+      {
+        "month": "Dec-25",
+        "hours": "RTC",
+        "bidder": "Powerpulse Trading Solutions Ltd",
+        "mw": 100,
+        "rupees_per_kwh": 4.39,
+        "source_plant": "APL, Raipur TPP"
+      },
+      {
+        "month": "Dec-25",
+        "hours": "18.30 to 24.00Hrs",
+        "bidder": "Greenko Energies Pvt Ltd",
+        "mw": 200,
+        "rupees_per_kwh": 7.46,
+        "source_plant": "Greenko AP01 IREP Pvt Ltd, AP"
+      },
+      {
+        "month": "Mar-26",
+        "hours": "RTC",
+        "bidder": "Powerpulse Trading Solutions Ltd",
+        "mw": 150,
+        "rupees_per_kwh": 5.4,
+        "source_plant": "APL, Raipur TPP"
+      },
+      {
+        "month": "Mar-26",
+        "hours": "RTC",
+        "bidder": "Powerpulse Trading Solutions Ltd",
+        "mw": 150,
+        "rupees_per_kwh": 5.4,
+        "source_plant": "Mahan Energen Limited U-2"
+      }
+    ]
+  },
+  "revenue_collected_2024_25": {
+    "source": "https://spb.kerala.gov.in/economic-review/ER2025/appendix/1122.html",
+    "kerala_only_crore": 20565.2,
+    "method": "Published total 20861.21 less outside-state trading 296.01",
+    "rows": [
+      {
+        "category": "Domestic LT",
+        "market": "Kerala",
+        "energy_mu": 13873.78,
+        "revenue_crore": 7916.84
+      },
+      {
+        "category": "Commercial LT*",
+        "market": "Kerala",
+        "energy_mu": 4986.72,
+        "revenue_crore": 5490.38
+      },
+      {
+        "category": "Public lighting-LT",
+        "market": "Kerala",
+        "energy_mu": 378.25,
+        "revenue_crore": 206.6
+      },
+      {
+        "category": "Irrigation & Dewatering-LT",
+        "market": "Kerala",
+        "energy_mu": 426.1,
+        "revenue_crore": 153.07
+      },
+      {
+        "category": "Industrial LT",
+        "market": "Kerala",
+        "energy_mu": 1319.45,
+        "revenue_crore": 1059.51
+      },
+      {
+        "category": "HT & EHT",
+        "market": "Kerala",
+        "energy_mu": 6077.97,
+        "revenue_crore": 4902.39
+      },
+      {
+        "category": "Railway Traction**",
+        "market": "Kerala",
+        "energy_mu": 477.26,
+        "revenue_crore": 324.03
+      },
+      {
+        "category": "Licensees (Bulk Supply)",
+        "market": "Kerala",
+        "energy_mu": 608.82,
+        "revenue_crore": 512.38
+      },
+      {
+        "category": "Outside State sale (trading)",
+        "market": "outside Kerala",
+        "energy_mu": 395.7,
+        "revenue_crore": 296.01
+      }
+    ]
+  }
+}
