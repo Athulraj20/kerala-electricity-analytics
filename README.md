@@ -2,13 +2,11 @@
 
 An eight-page Power BI project exploring Kerala’s electricity demand, supply, purchases, bids, consumer collections, and financial accounts.
 
-![Kerala Electricity dashboard preview](media/KSEB-home-hydro-wind.png)
 
 ## Data pipeline
 
 Airflow orchestrates the workflow, Databricks runs the data processing, and dbt builds and checks the reporting tables. Power BI presents the results through KPI cards, charts, and custom visuals with tooltips and load animations.
 
-![Pipeline overview](media/kseb-pipeline-flow.png)
 
 ## Report pages
 
